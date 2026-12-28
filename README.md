@@ -1,5 +1,7 @@
 # Palabras
 
+**Open the app: https://mostafahamedabdelmasoud.github.io/Spanish-Trainer/**
+
 Flashcards and quizzes for your own Spanish words. React, TypeScript and Vite, with no server.
 
 ```sh
